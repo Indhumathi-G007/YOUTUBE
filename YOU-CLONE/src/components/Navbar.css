@@ -1,0 +1,65 @@
+.navbar {
+  height: 60px;
+  background: #0f0f0f;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  position: fixed;
+  width: 98.1%;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-left, .nav-center, .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  height: 25px;
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+
+}
+
+.nav-center input {
+  width: 450px;
+  height: 35px;
+  border: 1px solid #303030;
+  background: #181818;
+  border-radius: 2px;
+  color: white;
+  padding: 0 10px;
+}
+
+.search-btn {
+  height: 35px;
+  width: 60px;
+  background: #303030;
+  border: none;
+  cursor: pointer;
+}
+
+.mic {
+  padding: 8px;
+  background: #181818;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.profile {
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.search-btn svg {
+  color: white;
+}

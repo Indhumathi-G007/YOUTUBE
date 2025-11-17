@@ -1,0 +1,11 @@
+/* Target the main body of the page */
+body {
+    background-color: #000000; /* or simply 'black' */
+    color: #FFFFFF; /* IMPORTANT: Change text color to white so it's readable on black */
+}
+
+/* If there is a specific content wrapper */
+.content-wrapper {
+    background-color: #000000; /* or simply 'black' */
+    color: #FFFFFF;
+}

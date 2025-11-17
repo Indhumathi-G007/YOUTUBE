@@ -1,0 +1,42 @@
+/* src/components/Categories.css */
+
+
+.categories-bar {
+    display: flex;
+    overflow-x: scroll; /* Allows the bar to scroll horizontally */
+    white-space: nowrap; /* Prevents buttons from wrapping */
+    padding: 20px 0;
+    margin-bottom: 10px;
+    /* Hide the scrollbar for a cleaner look */
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+   
+}
+
+/* Hide scrollbar for Webkit browsers (Chrome, Safari) */
+.categories-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.category-button {
+    background-color: #303030;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+    flex-shrink: 0; /* Prevents buttons from shrinking */
+}
+
+.category-button:hover {
+    background-color: #4c4c4c;
+}
+
+.category-button.active {
+    background-color: rgb(240, 232, 232);
+    color: #0f0f0f;
+    font-weight: 500;
+}

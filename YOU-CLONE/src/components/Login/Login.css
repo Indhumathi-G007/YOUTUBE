@@ -1,0 +1,103 @@
+/* Full screen gradient background */
+.unique-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #0a070d, #4d6183);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: gradientShift 6s infinite alternate ease-in-out;
+}
+
+/* Animated gradient effect */
+@keyframes gradientShift {
+  0% { background: linear-gradient(135deg, #0b0c0d, #158dc5); }
+  100% { background: linear-gradient(135deg, #ff5f6d, #ffc371); }
+}
+
+/* Glass + Glow card */
+.unique-card {
+  width: 360px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 22px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255,255,255,0.3);
+  box-shadow: 0 0 25px rgba(0,0,0,0.3), 0 0 20px rgba(255,255,255,0.3);
+  text-align: center;
+  animation: popup 0.7s ease;
+}
+
+@keyframes popup {
+  0% { transform: scale(0.7); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.title {
+  color: #fff;
+  font-size: 30px;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+/* Floating label inputs */
+.input-box {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.input-box input:focus {
+  background: rgba(255,255,255,0.3);
+  box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* Label animation */
+.input-box label {
+  position: absolute;
+  top: 14px;
+  left: 15px;
+  color: #f2f2f2;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  background: rgba(0,0,0,0.2);
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+
+/* Unique button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(45deg, #ff8a00, #e52e71);
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.5);
+}
